@@ -1,0 +1,22 @@
+{
+  "name": "undead-extinction",
+  "app_id": "undead-extinction",
+  "cdn_base": "https://cdn.jsdelivr.net/gh/{username}/game-repos@main/undead-extinction/",
+  "files": {
+    "loader": "Release\\_UnityLoader.js",
+    "data": {
+      "path": "Release\\UndeadExtinction.data",
+      "size": 30670594,
+      "size_mb": 29.25,
+      "needs_chunk": true,
+      "chunks": 2
+    }
+  },
+  "requires_chunks": [
+    {
+      "type": "data",
+      "path": "Release\\UndeadExtinction.data",
+      "chunks": 2
+    }
+  ]
+}
